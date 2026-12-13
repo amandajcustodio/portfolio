@@ -1,0 +1,25 @@
+/* Tailwind v4: kept in plain CSS (Sass does not support its @import) */
+@import "tailwindcss";
+
+/* Tailwind's `dark:` variant follows data-theme on <html> (not the OS setting) */
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+@custom-variant light (&:where([data-theme="light"], [data-theme="light"] *));
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-muted: var(--muted);
+  --color-surface: var(--surface);
+  --color-line: var(--line);
+
+  --color-white-50: var(--color-white-50);
+  --color-pink-150: var(--color-pink-150);
+  --color-pink-200: var(--color-pink-200);
+  --color-pink-250: var(--color-pink-250);
+  --color-blue-500: var(--color-blue-500);
+  --color-purple-650: var(--color-purple-650);
+  --color-purple-750: var(--color-purple-750);
+
+  --font-sans: var(--font-default);
+  --font-display: var(--font-highlight);
+}

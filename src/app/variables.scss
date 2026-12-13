@@ -1,0 +1,65 @@
+// Theme comes from `data-theme` on <html> (set before first paint, see preferences-script.ts)
+
+:root {
+  --color-white-50: #fffdff;
+  --color-pink-150: #f237f6;
+  --color-pink-200: #ff00ff;
+  --color-pink-250: #790a7b;
+  --color-blue-500: #3d4cff;
+  --color-purple-650: #120720;
+  --color-purple-750: #0f051d;
+  --color-purple-850: #08010f;
+
+  --gradient-brand: linear-gradient(90deg, var(--color-blue-500), var(--color-pink-150));
+}
+
+// Dark (default)
+:root,
+[data-theme="dark"] {
+  color-scheme: dark;
+
+  --background: var(--color-purple-650);
+  --foreground: #ffffff;
+  --muted: rgb(255 255 255 / 0.72);
+  --line: rgb(255 255 255 / 0.85);
+  --surface: var(--color-purple-850);
+  --nav-bg: rgb(255 255 255 / 0.04);
+  --menu-bg: #22145a;
+  --menu-border: rgb(122 94 255 / 0.45);
+  --button-dark: #1f1a22;
+  --chip-bg: #e6e3ec;
+  --chip-fg: #1c1525;
+  --dot-grid: rgb(61 56 180 / 0.55);
+  --overlay: rgb(10 6 18 / 0.72);
+  --input-bg: #140a24;
+
+  --glow-1: rgb(58 61 255 / 0.55);
+  --glow-2: rgb(214 38 208 / 0.55);
+  --glow-3: rgb(120 30 160 / 0.45);
+  --glow-4: rgb(45 40 70 / 0.8);
+}
+
+// Light
+[data-theme="light"] {
+  color-scheme: light;
+
+  --background: var(--color-white-50);
+  --foreground: var(--color-purple-650);
+  --muted: rgb(18 7 32 / 0.75);
+  --line: rgb(18 7 32 / 0.85);
+  --surface: #ffffff;
+  --nav-bg: rgb(255 255 255 / 0.55);
+  --menu-bg: #7a6fb0;
+  --menu-border: rgb(80 60 160 / 0.5);
+  --button-dark: #1f1a22;
+  --chip-bg: #e6e3ec;
+  --chip-fg: #1c1525;
+  --dot-grid: rgb(140 120 230 / 0.45);
+  --overlay: rgb(30 26 40 / 0.55);
+  --input-bg: #ffffff;
+
+  --glow-1: rgb(160 170 255 / 0.55);
+  --glow-2: rgb(240 140 240 / 0.5);
+  --glow-3: rgb(200 160 255 / 0.45);
+  --glow-4: rgb(255 210 230 / 0.6);
+}
