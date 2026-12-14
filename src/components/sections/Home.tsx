@@ -1,8 +1,8 @@
 "use client";
 
 import { motion } from "motion/react";
-import Image from "next/image";
 import { LuCircleArrowDown, LuDownload, LuGithub, LuLinkedin, LuMail, LuMapPin, LuPhone } from "react-icons/lu";
+import Avatar from "@/components/ui/Avatar";
 import { cvFileName, profile } from "@/data/portfolio";
 import { useLocale } from "@/lib/preferences";
 
@@ -91,14 +91,7 @@ export default function Home({ hasCv }: { hasCv: boolean }) {
           </svg>
 
           <div className="relative size-full overflow-hidden rounded-full shadow-[0_0_60px_rgb(242_55_246/0.35)]">
-            <Image
-              src="/images/profile.jpg"
-              alt={t.hero.photoAlt}
-              fill
-              priority
-              sizes="(min-width: 1024px) 410px, (min-width: 640px) 360px, 280px"
-              className="object-cover object-[50%_35%]"
-            />
+            <Avatar label={t.hero.photoAlt} />
           </div>
 
           {hasCv && (
