@@ -84,7 +84,7 @@ const en: Dictionary = {
     location: "Sorocaba, Brazil",
     available: "Open to new opportunities",
     scrollDown: "Scroll to the next section",
-    photoAlt: "Photo of Amanda Custodio",
+    photoAlt: "Illustration of Amanda Custodio",
   },
   about: {
     title: "About me",
@@ -161,7 +161,7 @@ const pt: Dictionary = {
     location: "Sorocaba, Brasil",
     available: "Aberta a novas oportunidades",
     scrollDown: "Ir para a próxima seção",
-    photoAlt: "Foto de Amanda Custodio",
+    photoAlt: "Ilustração de Amanda Custodio",
   },
   about: {
     title: "Sobre mim",
@@ -238,7 +238,7 @@ const es: Dictionary = {
     location: "Sorocaba, Brasil",
     available: "Abierta a nuevas oportunidades",
     scrollDown: "Ir a la siguiente sección",
-    photoAlt: "Foto de Amanda Custodio",
+    photoAlt: "Ilustración de Amanda Custodio",
   },
   about: {
     title: "Sobre mí",
@@ -315,7 +315,7 @@ const fr: Dictionary = {
     location: "Sorocaba, Brésil",
     available: "Ouverte à de nouvelles opportunités",
     scrollDown: "Aller à la section suivante",
-    photoAlt: "Photo d'Amanda Custodio",
+    photoAlt: "Illustration d'Amanda Custodio",
   },
   about: {
     title: "À propos",
